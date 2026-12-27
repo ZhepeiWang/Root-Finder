@@ -15,3 +15,7 @@ include_directories(
 )
 
 add_executable(${PROJECT_NAME}_example example/root_finder_example.cpp example/JenkinsTraub/jt.cpp)
+
+enable_testing()
+add_executable(${PROJECT_NAME}_test test/root_finder_test.cpp)
+add_test(NAME ${PROJECT_NAME}_test COMMAND ${PROJECT_NAME}_test)
